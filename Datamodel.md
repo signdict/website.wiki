@@ -1,0 +1,35 @@
+= Data Model =
+
+== Word ==
+
+* Language
+* Text
+* has_many :videos
+* has_many :tags
+* Somehow links to words in other languages or even in the same for synonyms
+
+== Video ==
+
+* User
+* State (uploaded, transcoded, waiting_for_review, published, deleted)
+* Copyright
+* license
+* Link to original
+* has_many :votes
+* type (at first only word, but later also: phrases, lesson, ...)
+
+== User ==
+
+* Email
+* Name
+* Short Bio
+* Picture
+* has_many :videos
+* has_many :votes_on_videos
+
+== Language ==
+
+* Letter Code for Sign Language
+* Long Name
+* Default i18n language for site
+
