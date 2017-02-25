@@ -1,7 +1,7 @@
-Thank you for reading the document. Here I want to list all the
-things where this project might need help.
+Awesome! Thanks for opening this document. Here you will find
+all the ways you can help me 👍.
 
-# A logo
+# We need a logo
 
 This is one of the most important things we need right now. The logo
 should somehow transport that this project deals with sign language.
@@ -29,3 +29,7 @@ early phase to have tickets marked as ["for beginners"](https://github.com/signd
 have a solid code base, we will mark tickets with that label.
 
 Please look into [our milestones](https://github.com/signdict/website/milestones?direction=asc&sort=due_date&state=open) to check where you can help or send an email to [mail@signdict.org](mailto:mail@signdict.org)..
+
+# Spread the word
+
+Can't write code? Design? Don't worry. We always need help with social media. Post tweets / facebook messages / whatever you are in to about this project. Thank you <3 !
