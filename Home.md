@@ -5,4 +5,4 @@ documents about the project. Hope this helps.
 
 * [Product Ideas](https://github.com/signdict/website/wiki/Product-Ideas)
 * [Datamodel](https://github.com/signdict/website/wiki/Datamodel)
-* [Help needed](../Help needed)
+* [Want to help? Here is how.](../Help needed)
