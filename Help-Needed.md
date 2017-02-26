@@ -1,5 +1,5 @@
 Awesome! Thanks for opening this document. Here you will find
-all the ways you can help me 👍.
+all the ways you can help us 👍.
 
 # We need a logo
 
