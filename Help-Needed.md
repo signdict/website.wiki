@@ -1,5 +1,5 @@
 Awesome! Thanks for opening this document. Here you will find
-all the ways you can help us 👍.
+all the ways you can help us 🙇.
 
 If anything is unclear in this document, feel free to ask in our [Slack Channel](https://signdict-slack-invite.herokuapp.com/). We are trying our best to help you 👍 .
 
