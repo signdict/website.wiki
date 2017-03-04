@@ -8,6 +8,12 @@
 * has_many :tags
 * Somehow links to words in other languages or even in the same for synonyms
 
+One little note: it is possible to have more than one video per word. The german sign
+language has lots of variations and dialects, there is no "rigt" sign, just many possible
+ones. I am thinking of adding a voting functionality to upvote the most common used or
+something like that.
+
+
 ## Video
 
 * User
