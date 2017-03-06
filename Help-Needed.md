@@ -30,7 +30,7 @@ things before opening a huge PR though. Right now the project is in a too
 early phase to have tickets marked as ["for beginners"](https://github.com/signdict/website/labels/beginner%20friendly), but as soon as we
 have a solid code base, we will mark tickets with that label.
 
-Please look into [our milestones](https://github.com/signdict/website/milestones?direction=asc&sort=due_date&state=open) to check where you can help and our [CONTRIBUING.md](https://github.com/signdict/website/blob/master/CONTRIBUTING.md) for some guidance. Alternativly send an email to [mail@signdict.org](mailto:mail@signdict.org).
+Please look into [our milestones](https://github.com/signdict/website/milestones?direction=asc&sort=due_date&state=open) to check where you can help and our [CONTRIBUTING.md](https://github.com/signdict/website/blob/master/CONTRIBUTING.md) for some guidance. Alternativly send an email to [mail@signdict.org](mailto:mail@signdict.org).
 
 # Spread the word
 
