@@ -35,7 +35,9 @@ something like that.
 
 ## Language
 
-* Letter Code for Sign Language
+* Letter Code (ISO 639-3) for Sign Language
 * Long Name
+* Short Name
 * Default i18n language for site
 
+For example: gsg, "Deutsche Gebärdensprache", "DGS", "de"
