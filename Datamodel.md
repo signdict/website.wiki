@@ -4,6 +4,7 @@
 
 * Language
 * Text
+* Description 
 * has_many :videos
 * has_many :tags
 * Somehow links to words in other languages or even in the same for synonyms
