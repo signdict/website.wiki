@@ -3,25 +3,6 @@ all the ways you can help us 🙇.
 
 If anything is unclear in this document, feel free to ask in our [Slack Channel](https://signdict-slack-invite.herokuapp.com/). We are trying our best to help you 👍 .
 
-# We need a logo
-
-This is one of the most important things we need right now. The logo
-should somehow transport that this project deals with sign language.
-With an interesting twist on it. Just a pair of hands is the goto logo
-for projects dealing with sign language. I am searching for something
-more unique than that.
-
-Discuss with us in [this ticket](https://github.com/signdict/website/issues/14)
-or send an email to [mail@signdict.org](mailto:mail@signdict.org).
-
-# Website design
-
-Right now this project does not have a design. And design is important
-if you want to be successful. So yes, we need your help!
-
-Discuss with us in [this ticket](https://github.com/signdict/website/issues/15)
-or send an email to [mail@signdict.org](mailto:mail@signdict.org).
-
 # Elixir / JS Developers
 
 We always are in need for developers who can help out. Every pull request is
