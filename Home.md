@@ -24,4 +24,4 @@ Please look into [our milestones](https://github.com/signdict/website/milestones
 
 # Spread the word
 
-Can't write code? Design? Don't worry. We always need help with social media. Post tweets / facebook messages / whatever you are in to about this project. Thank you <3 !
+Can't write code or sign? Don't worry. We always need help with social media. Post tweets / facebook messages / whatever you are in to about this project. Thank you <3 !
