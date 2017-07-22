@@ -4,5 +4,3 @@ Here you will find design documents, product ideas and lots of other
 documents about the project. Hope this helps.
 
 * [Want to help? Here is how.](Help-needed)
-* [Product Ideas](https://github.com/signdict/website/wiki/Product-Ideas)
-* [Datamodel](https://github.com/signdict/website/wiki/Datamodel)
