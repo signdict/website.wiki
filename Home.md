@@ -7,10 +7,9 @@ Want to help? Awesome! Here you will find all the ways you can help us 🙇.
 Can you speak the german sign language? Go to [signdict.org](https:///signdict.org) and add words
 with the help of your webcam!
 
-## Discuss features with us in our forum
+## Discuss features with us
 
-We have a [forum](https://community.signdict.org/) where we can discuss new ideas for SignDict or help
-others understand basic concepts behind the sign language. Ask everything you want to know there.
+Simply create a new issue on [Github](https://github.com/signdict/website/issues) and we will see if and when it can be implemented.
 
 ## Elixir / JS Developers
 
