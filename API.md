@@ -28,8 +28,7 @@ For example with a link like this:
 <a href='#{video.originalHref}'>#{video.copyright}</a> under 
 <a href='https://creativecommons.org/licenses/#{video.license}'>#{video.license}</a>
 ```
-
- A link back to the page on SignDict would be great, too. 
+Pease do not hotlink the content on the CDN, copy it and serve it with your own CDN. A link back to the page on SignDict would be great, too. 
 
 # Entries
 
