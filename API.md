@@ -5,9 +5,9 @@ An example query to search for all words containing "Zug":
 ```graphql
 {
   search(word: "Zug") {
+    id
     text
     type
-    url
     currentVideo {
       videoUrl
       license
