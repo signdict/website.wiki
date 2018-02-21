@@ -11,6 +11,8 @@ An example query to search for all words containing "Zug":
     currentVideo {
       videoUrl
       license
+      copyright
+      originalHref
       user {
         name
       }
@@ -19,7 +21,15 @@ An example query to search for all words containing "Zug":
 }
 ```
 
-If you use the API please make sure to respect the license of the videos and display it next to the video. A link back to the page on SignDict would be great, too.
+If you use the API please make sure to respect the license of the videos and display it next to the video.
+For example with a link like this: 
+
+```html
+<a href='#{video.originalHref}'>#{video.copyright}</a> under 
+<a href='https://creativecommons.org/licenses/#{video.license}'>#{video.license}</a>
+```
+
+ A link back to the page on SignDict would be great, too. 
 
 # Entries
 
