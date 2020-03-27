@@ -34,4 +34,4 @@ Pease do not hotlink the content on the CDN, copy it and serve it with your own 
 
 An entry contains of some metadata like `text` and `type` and the videos attached to it. You will find the currently highest voted video in `currentVideo` and all other videos in the `videos` attribute.
 
-Questions? Ask them [in our Gitter chat](https://gitter.im/signdict/Lobby).
+Questions? Send us [an email](mailto:mail@signdict.org).
